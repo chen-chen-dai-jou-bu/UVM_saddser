@@ -1,0 +1,19 @@
+EX1
+?œâ??€ filelist_sadder.f							# TB + RTL compile order file
+?œâ??€ Makefile
+?œâ??€ README.START									# README: This File
+?œâ??€ rtl/													# All DUT files are under this directory
+?‚Â Â??”â??€ sadder.v									# DUT : Sequential Adder with Verilog HDL
+?”â??€ testbench/										# All testbench relative files
+    ?œâ??€ agent/										# All Agent relative components/objects under this directory
+    ?‚Â Â??œâ??€ in_monitor.sv					# provided input monitor
+    ?‚Â Â??œâ??€ sequences/						# put sequence under this directory
+    ?‚Â Â??”â??€ transactions/					# put transactions under this directory
+    ?œâ??€ interfaces/								# All interface files under this directory
+    ?‚Â Â??”â??€ sadder_intf.sv				# DUT and TB interface file available for your
+    ?œâ??€ packages/									# Put all package and common shared file under this directory
+    ?‚Â Â??œâ??€ packat_base_trans.sv	# base transaction available for you to extend
+    ?‚Â Â??”â??€ sadder_vip_pkg.sv			# Sequential Adder package file to edit
+    ?œâ??€ tb_env/										# Put env, scoreboard, reference model and testbench here
+    ?‚Â Â??”â??€ ref_model.sv					# Sequential Adder Reference Model Available for you
+    ?”â??€ tests/										# Put Top level test class under this directory
